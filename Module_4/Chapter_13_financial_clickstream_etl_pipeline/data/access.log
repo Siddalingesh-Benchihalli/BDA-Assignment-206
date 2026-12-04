@@ -1,0 +1,4 @@
+192.0.2.10 - - [01/Nov/2026:10:00:00] "GET /home HTTP/1.1" 200 Mozilla/5.0
+192.0.2.11 - - [01/Nov/2026:10:05:00] "POST /login HTTP/1.1" 200 Chrome/120
+192.0.2.12 - - [01/Nov/2026:10:06:00] "GET /account HTTP/1.1" 404 Mozilla/5.0
+192.0.2.13 - - [01/Nov/2026:10:07:00] "GET /transfer HTTP/1.1" 200 Googlebot

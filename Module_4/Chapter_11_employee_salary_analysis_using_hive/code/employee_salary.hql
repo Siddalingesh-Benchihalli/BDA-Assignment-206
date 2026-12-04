@@ -1,0 +1,8 @@
+CREATE DATABASE IF NOT EXISTS company_db;
+USE company_db;
+CREATE TABLE IF NOT EXISTS Employee(emp_id INT,emp_name STRING,department STRING,salary DOUBLE)
+ROW FORMAT DELIMITED FIELDS TERMINATED BY ',' STORED AS TEXTFILE;
+INSERT OVERWRITE TABLE Employee VALUES
+(101,'Rahul','IT',60000),(102,'Priya','HR',45000),(103,'Anil','Finance',75000),(104,'Sneha','IT',55000),(105,'Kiran','Sales',40000);
+SELECT * FROM Employee;
+SELECT * FROM Employee WHERE salary > 50000;

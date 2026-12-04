@@ -1,0 +1,4 @@
+[
+ {"id":101,"customer":1,"amount":5500,"payment":{"status":"SUCCESS","mode":"UPI"}},
+ {"id":102,"customer":2,"amount":2500,"payment":{"status":"FAILED","mode":"CARD"}}
+]

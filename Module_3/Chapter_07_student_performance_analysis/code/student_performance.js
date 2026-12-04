@@ -1,0 +1,11 @@
+db.Student.deleteMany({});
+db.Student.insertMany([
+ {student_id:"S101",name:"Ananya",department:"CSE",marks:92},
+ {student_id:"S102",name:"Rahul",department:"ECE",marks:76},
+ {student_id:"S103",name:"Meera",department:"CSE",marks:88},
+ {student_id:"S104",name:"Arjun",department:"ISE",marks:81},
+ {student_id:"S105",name:"Sneha",department:"ECE",marks:69},
+ {student_id:"S106",name:"Kiran",department:"CSE",marks:95}
+]);
+print("All students");db.Student.find().forEach(printjson);
+print("Marks above 80");db.Student.find({marks:{$gt:80}}).sort({marks:-1}).forEach(printjson);
